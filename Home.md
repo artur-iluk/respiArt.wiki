@@ -1,7 +1,6 @@
-![respiArt v4 CAD](https://www.facebook.com/photo.php?fbid=2544122419139425&set=a.2539500179601649&type=3&eid=ARA0CxKvAKoMbG1vE23yH9WqhfRwtFBfFLH2K3eqw5s6-VVUXYxrz0Dhr_ZI356pqFlnNpl2A8nlp_RK)
 Welcome to the respiArt wiki!
 respiArt - extremely simply and cheap ventilator with advanced automatic modes.
-
+![](https://drive.google.com/open?id=1LMe4n50ragf4eztBpkVJxkLWab2stYMZ)
 Current state and functions:
 https://www.youtube.com/watch?v=BUc_lD-wEiQ
 
