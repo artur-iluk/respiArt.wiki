@@ -1,6 +1,9 @@
 Welcome to the respiArt wiki!
 respiArt - extremely simply and cheap ventilator with advanced automatic modes.
 
+Current state and functions:
+https://www.youtube.com/watch?v=BUc_lD-wEiQ
+
 CMV – Continous Mandatory Ventilation
 SIMV-PC – Synchronized Intermittent Mandatory Ventilation – Pressure Controlled
 PRVC – Pressure Regulated Volume Controlled
