@@ -16,7 +16,7 @@ Assumptions:
 5. function of warming and humidification of inspired air
 6. 4-6 x 18650 battery power backup
 7. setting on three potentiometers:
-  a) frequency 10-20 breath/min. Set to minimum activate automatic assist mode with pressure trigger
+  a) frequency 10-20 breath/min. Set to minimum to activate automatic assist mode with pressure trigger
   b) volume of single breath [mL]
   c) inspiration pressure - maintained by control of stepper speed by actual pressure measurement
 8. alarm LEDs:
